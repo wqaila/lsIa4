@@ -1,0 +1,37 @@
+# 忽略所有 downloads 目录
+downloads/
+bilibili_downloader/downloads/
+
+# 语料与语气打标产物（含台词原文，属数据不属源码，不入库）
+# 对应 `.workbuddy-ai/tools/collect_files.py` 的 SKIP_DIRS；
+# 决策依据见 `zjy7/prepare_data.py` 第 596 行注释。
+speaker_tags/
+speaker_filtered/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Cookie 文件（敏感信息）
+bilibili_cookies.txt
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Cookie 备份（GUI 保存前自动生成，含同样完整的凭据，必须忽略）
+
+bilibili_cookies.txt.bak-*
+
+bilibili_cookies*.bak*
+

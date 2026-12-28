@@ -1,0 +1,22 @@
+# 统一换行符，避免 Windows/Linux 克隆后脚本损坏
+* text=auto
+
+# Windows 批处理 / PowerShell：CRLF（.ps1 同时保留 UTF-8 BOM）
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Shell 脚本：LF
+*.sh text eol=lf
+
+# 二进制文件
+*.wav binary
+*.pcm binary
+*.mp3 binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.jar binary
+*.gguf binary
+*.bin binary

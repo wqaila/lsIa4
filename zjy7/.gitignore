@@ -1,0 +1,38 @@
+# ===== 模型与权重（体积大，不入库） =====
+models/
+merged_model/
+lora_output/
+gguf_output/
+downloads/
+# 备份目录（形如 downloads.bak-20261008/）：保留本地可回溯，
+# 但备份的同样是台词语料，不入库。
+downloads.bak-*/
+*.gguf
+*.safetensors
+*.bin
+
+# ===== 虚拟环境 =====
+lora_env/
+venv/
+.venv/
+env/
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+build/
+dist/
+
+# ===== 训练产物 / 日志 =====
+*.log
+eval_results.json
+training_history.json
+
+# ===== 编辑器 / 系统 =====
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,107 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-of-user/
+*.egg-info/
+*.egg
+.venv/
+.venv-asr/
+venv/
+env/
+lora_env/
+
+# ===== 模型权重 / 大文件 =====
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+models/
+ollama-models/
+_models/
+
+# ===== 下载缓存 / 训练产物 =====
+downloads/
+gguf_output/
+merged_model/
+lora_output/
+zjy7/data/
+zjy9/server/data/
+
+# ===== 运行时数据（数据库、日志、密钥）=====
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+logs/
+*.pid
+
+# ===== 凭据（绝对不要提交）=====
+.env
+.env.local
+.env.wifi
+bilibili_cookies.txt
+bilibili_cookies*.bak*
+runtime_config.json
+.encryption_key
+wifi_config.h
+.local/
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# ===== 生成/私有音频与素材 =====
+*.pcm
+*.wav
+!zjy13/tests/audio/asr_example.wav
+zjy13/server/characters/voices/
+zjy10/dataset/
+zjy10/characters/
+zjy10/outputs/
+zjy10/history/
+zjy10/configs/
+
+# ===== 构建产物 =====
+build/
+dist/
+.gradle/
+*.jar
+*.apk
+*.aab
+*.class
+*.o
+*.so
+*.dll
+*.exe
+local.properties
+zjy6/android_app/gradle/gradle-8.2/
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+*.tmp
+
+# ===== 单个项目的大体积二进制 =====
+zjy6/android_app/app/*.zip
+# 他人仓库克隆，有自己的远程，不并入本仓库
+zjy6/android_app/skill-festival-submissions/
+# 根目录临时脚本/输出（下划线前缀，仅根目录）
+/_*.py
+/_*.txt
+/_*.bin
+/_*.log
+/_*.sh
+/_*.ps1
