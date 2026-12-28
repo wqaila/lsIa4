@@ -1,6 +1,6 @@
 <div align="center">
 
-# Isla2 · 次元萌盒
+# 次元星徽
 
 **一个围绕「二次元 AI 陪伴」展开的个人技术项目集合**
 
@@ -61,7 +61,7 @@
 
 | # | 项目 | 定位 | 技术栈 | 状态 |
 |:-:|---|---|---|:-:|
-| 1 | [`zjy2`](zjy2/) | **次元萌盒** · 桌面级 AI 硬件产品方案 | 产品文档 + 计算器示例 | 📝 方案 |
+| 1 | [`zjy2`](zjy2/) | **次元星徽** · 桌面级 AI 硬件产品方案 | 产品文档 + 计算器示例 | 📝 方案 |
 | 2 | [`zjy5`](zjy5/) | **B站下载器 + 视频台词识别** | Python / yt-dlp / Playwright / Whisper / PaddleOCR | ✅ 可用 |
 | 3 | [`zjy6`](zjy6/) | **Qwen 多端本地部署** | Android(Kotlin+JNI) / llama.cpp | ⚠️ 部分 |
 | 4 | [`zjy7`](zjy7/) | **角色 LoRA 微调流水线** | transformers / peft / Qwen2.5-7B | ✅ 流水线完整（数据未随仓库分发） |
